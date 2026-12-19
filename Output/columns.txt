@@ -1,0 +1,54 @@
+Columns for table addresses: 
+['address_id' 'region' 'urban_density' 'flood_zone' 'distance_to_river_km'
+ 'elevation_m' 'soil_type' 'year_built' 'property_type' 'roof_type'
+ 'basement' 'trees_within_5m' 'listed_building' 'bedrooms' 'energy_rating'
+ 'solar_panels'] 
+
+Columns for table claims: 
+['claim_id' 'policy_id' 'line' 'peril' 'loss_date' 'report_date' 'status'
+ 'paid_to_date' 'incurred_to_date' 'recoveries' 'repairer_id'
+ 'third_party_id'] 
+
+Columns for table customers: 
+['customer_id' 'surname' 'date_of_birth' 'occupation' 'marital_status'
+ 'household_size' 'credit_band' 'prior_claims_5y' 'licence_points'
+ 'years_at_address' 'customer_since_year' 'email_domain'
+ 'marketing_consent' 'document_preference' 'previous_insurer'
+ 'campaign_code' 'branch_id' 'marketing_segment'] 
+
+Columns for table policies_buildings: 
+['row_id' 'policy_id' 'customer_id' 'address_id' 'period_start'
+ 'period_end' 'exposure' 'policyholder_age' 'sum_insured'
+ 'construction_type' 'occupancy' 'days_unoccupied' 'smoke_alarms'
+ 'accidental_damage_cover' 'mortgage' 'voluntary_excess'
+ 'compulsory_excess' 'channel' 'payment_method' 'missed_payments_12m'
+ 'new_business' 'renewal_count' 'days_quote_to_inception'
+ 'discount_applied' 'written_premium' 'customer_service_contacts'
+ 'renewal_decision'] 
+
+Columns for table policies_contents: 
+['row_id' 'policy_id' 'customer_id' 'address_id' 'period_start'
+ 'period_end' 'exposure' 'policyholder_age' 'sum_insured' 'tenure'
+ 'security_level' 'high_value_items' 'accidental_damage_cover'
+ 'works_from_home' 'lodgers' 'bicycle_cover' 'voluntary_excess'
+ 'compulsory_excess' 'channel' 'payment_method' 'missed_payments_12m'
+ 'new_business' 'renewal_count' 'days_quote_to_inception'
+ 'discount_applied' 'written_premium' 'customer_service_contacts'
+ 'renewal_decision'] 
+
+Columns for table policies_motor: 
+['row_id' 'policy_id' 'customer_id' 'address_id' 'period_start'
+ 'period_end' 'exposure' 'driver_age' 'years_licensed' 'ncb_years'
+ 'vehicle_value_group' 'vehicle_age' 'make_model' 'engine_size_cc'
+ 'body_type' 'transmission' 'seats' 'vehicle_colour' 'fuel_type'
+ 'driver_assist' 'cover_type' 'annual_mileage' 'overnight_parking'
+ 'vehicle_use' 'named_young_driver' 'telematics_opt_in' 'telematics_score'
+ 'voluntary_excess' 'compulsory_excess' 'channel' 'payment_method'
+ 'missed_payments_12m' 'new_business' 'renewal_count'
+ 'days_quote_to_inception' 'discount_applied' 'written_premium'
+ 'customer_service_contacts' 'renewal_decision'] 
+
+Columns for table weather: 
+['address_id' 'year' 'hail_days' 'wind_exposure_index' 'freezing_days'
+ 'dry_summer_index' 'wildfire_index' 'rainfall_mm' 'mean_temperature_c'] 
+

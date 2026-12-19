@@ -1,0 +1,14 @@
+addresses : (575983, 16) 
+
+claims : (163150, 12) 
+
+customers : (545240, 18) 
+
+policies_buildings : (707726, 27) 
+
+policies_contents : (721617, 28) 
+
+policies_motor : (979968, 39) 
+
+weather : (2879915, 9) 
+

@@ -1,0 +1,21 @@
+Duplicate info for table addresses: 
+0 
+
+Duplicate info for table claims: 
+0 
+
+Duplicate info for table customers: 
+0 
+
+Duplicate info for table policies_buildings: 
+0 
+
+Duplicate info for table policies_contents: 
+0 
+
+Duplicate info for table policies_motor: 
+0 
+
+Duplicate info for table weather: 
+0 
+
