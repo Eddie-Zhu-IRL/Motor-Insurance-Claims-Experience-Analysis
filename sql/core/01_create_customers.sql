@@ -1,0 +1,20 @@
+CREATE TABLE core.customers (
+    customer_id TEXT PRIMARY KEY,
+    surname TEXT,
+    date_of_birth DATE,
+    occupation TEXT,
+    marital_status TEXT,
+    household_size DOUBLE PRECISION,
+    credit_band TEXT,
+    prior_claims_5y BIGINT,
+    licence_points BIGINT,
+    years_at_address DOUBLE PRECISION,
+    customer_since_year BIGINT,
+    email_domain TEXT,
+    marketing_consent BOOLEAN,
+    document_preference TEXT,
+    previous_insurer TEXT,
+    campaign_code TEXT,
+    branch_id BIGINT,
+    marketing_segment TEXT
+);
