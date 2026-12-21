@@ -68,4 +68,40 @@ SQL views were developed to combine policy and claims information, calculate exp
 
 Claim records were matched to motor policy periods using policy identifiers and loss dates. Reconciliation queries were also used to verify policy counts, exposure and claim totals.
 
-Two different populations are used in this project:
+Two different processes are used in this project:
+
+| Process | Policy-period Records | Purpose |
+| --- | --- | --- |
+| **Portfolio Analysis** | 979,968 | Portfolio reporting and Power BI |
+| **Modelling** | 931,449 | Frequency modelling and pure premium analysis |
+
+*The modelling population excludes records with missing mileage or vehicle age, which are required for the selected frequency model.*
+
+## 6. Frequency Modelling
+**Objective**
+Estimate the expected number of claims per policy-year and investigate the relationship between claims frequency and rating factors.
+Methodology
+A Negative Binomial GLM was selected after comparing alternative frequency models.
+
+The modelling dataset contains:
+- 931,449 policy-period observations.
+- 748,128.70 policy-years of exposure.
+- 106,838 matched claims.
+The analysis compared:
+- Poisson GLM with continuous rating variables.
+- Poisson GLM with categorised rating variables.
+- Negative Binomial GLM with continuous rating variables.
+The Negative Binomial model was selected based on its ability to accommodate overdispersion and its model fit relative to the alternatives.
+Model diagnostics
+The selected model achieved an estimated Pearson dispersion statistic of approximately 0.99.
+
+Model assessment included information criteria, dispersion analysis and residual diagnostics.
+
+The selected model was used to generate annualised claim frequency estimates and predicted claim counts adjusted for policy exposure.
+
+
+
+
+
+
+
