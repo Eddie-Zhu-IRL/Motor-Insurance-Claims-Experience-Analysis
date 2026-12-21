@@ -64,10 +64,12 @@ motor-insurance-pricing/
 
 ## 5. Data Preparation and SQL
 
-PostgreSQL was used to organise the source data into three schemas:
-- raw: Imported source datasets.
+PostgreSQL was used to organise the source data into four schemas:
+- public: Imported source datasets.
 - core: Structured and prepared insurance data.
 - analysis: Analytical views and modelling datasets.
+- reporting: Aggregated data and views for reporting.
+
 Key datasets include policies_motor, customers and claims.
 
 SQL views were developed to combine policy and claims information, calculate exposure and net premium, and prepare datasets for subsequent analysis.
