@@ -39,9 +39,17 @@ motor-insurance-pricing/
 │
 ├── README.md
 │
+├── Output/
+│   ├── columns.txt
+│   └── top5_rows.txt
+│   ├── dtypes.txt
+│   └── duplicates.txt
+│   ├── missing.txt
+│   └── shape.txt
+│   
 ├── Power BI/
-│   ├── Motor_Portfolio_Overview.pbix
-│   └── screenshots/
+│   ├── Motor_Portfolio_Overview.pbix (Large File, Not Uploaded)
+│   └── Motor Portfolio Overview.pdf/
 │
 ├── Python/
 │   ├── 01_motor_frequency_glm.ipynb
@@ -49,9 +57,9 @@ motor-insurance-pricing/
 │   └── 03_motor_pure_premium.ipynb
 │
 └── SQL/
-    ├── SQL scripts for data preparation
-    ├── SQL views for analysis
-    └── Reconciliation queries
+    ├── core
+    ├── analysis
+    └── reporting
 ```
 
 ## 5. Data Preparation and SQL
