@@ -10,7 +10,7 @@ This project focuses on analyzing motor insurance claims experience, identifying
 The project demonstrates an actuarial workflow covering **data preparation, exploratory analysis, Generalised Linear Models (GLMs), pure premium calculation and portfolio-level reporting.**
 
 ## 2. Dataset Source and Acknowledgement
-Source: [Kaggle] (https://www.kaggle.com/)
+Source: [Kaggle](https://www.kaggle.com/)
 
 Challenge: IAA AI Assisted Hackathon 2026
 
