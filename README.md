@@ -55,3 +55,17 @@ motor-insurance-pricing/
     ├── SQL views for analysis
     └── Reconciliation queries
 ```
+
+## 5. Data Preparation and SQL
+
+PostgreSQL was used to organise the source data into three schemas:
+- raw: Imported source datasets.
+- core: Structured and prepared insurance data.
+- analysis: Analytical views and modelling datasets.
+Key datasets include policies_motor, customers and claims.
+
+SQL views were developed to combine policy and claims information, calculate exposure and net premium, and prepare datasets for subsequent analysis.
+
+Claim records were matched to motor policy periods using policy identifiers and loss dates. Reconciliation queries were also used to verify policy counts, exposure and claim totals.
+
+Two different populations are used in this project:
