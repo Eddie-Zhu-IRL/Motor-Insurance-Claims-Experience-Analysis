@@ -78,30 +78,85 @@ Two different processes are used in this project:
 *The modelling population excludes records with missing mileage or vehicle age, which are required for the selected frequency model.*
 
 ## 6. Frequency Modelling
+
 **Objective**
+
 Estimate the expected number of claims per policy-year and investigate the relationship between claims frequency and rating factors.
-Methodology
+
+**Methodology**
+
 A Negative Binomial GLM was selected after comparing alternative frequency models.
 
 The modelling dataset contains:
 - 931,449 policy-period observations.
 - 748,128.70 policy-years of exposure.
 - 106,838 matched claims.
+  
 The analysis compared:
 - Poisson GLM with continuous rating variables.
 - Poisson GLM with categorised rating variables.
 - Negative Binomial GLM with continuous rating variables.
+
 The Negative Binomial model was selected based on its ability to accommodate overdispersion and its model fit relative to the alternatives.
-Model diagnostics
+
+**Model diagnostics**
+
 The selected model achieved an estimated Pearson dispersion statistic of approximately 0.99.
 
 Model assessment included information criteria, dispersion analysis and residual diagnostics.
 
 The selected model was used to generate annualised claim frequency estimates and predicted claim counts adjusted for policy exposure.
 
+## 7. Severity Modelling
 
+**Objective**
 
+Estimate the expected claim cost, conditional on a claim having positive incurred cost.
 
+**Methodology**
+
+A Gamma GLM with a log link was selected for severity modelling because claim amounts are positive and strongly right-skewed.
+
+The severity dataset contains:
+- 110,901 positive-incurred claims.
+- Five claim perils:
+  - Bodily injury
+  - Glass and hail
+  - Own damage
+  - Theft
+  - Third-party property damage
+
+A baseline model using claim peril as an explanatory variable was developed. Additional policyholder characteristics, including driver age, years licensed and no-claims bonus years, were subsequently investigated.
+
+The additional variables did not demonstrate a convincing improvement in overall model performance, so the simpler peril-based model was retained for the pure premium calculation.
+
+**Severity observations**
+
+Claim severity varies substantially by peril. Bodily injury claims have considerably higher average incurred costs than property damage and glass claims.
+
+The severity distribution is also highly skewed, with a small number of exceptionally large claims influencing aggregate results.
+
+The analysis therefore considered both average and median severity, alongside model diagnostics and the influence of extreme observations
+
+## 8. Pure Premium Calculation
+
+**Objective**
+
+Combine the frequency and severity estimates to calculate an indicative expected claims cost per policy-year.
+
+The pure premium is calculated as:
+
+Pure Premium = Expected Claim Frequency × Expected Claim Severity
+
+The frequency model estimates the expected number of claims, while the severity model estimates average claim cost.
+
+Since the frequency model includes claims with zero incurred cost but the Gamma severity model only includes positive-incurred claims, a portfolio-level positive-claim proportion is applied to adjust the predicted frequency.
+
+The positive-incurred claim proportion used is approximately 98.75%.
+
+The severity estimate is calculated using the historical distribution of positive-incurred claims across the five perils.
+
+This approach produces a common weighted average severity, which is combined with the adjusted frequency estimates to calculate policy-level pure premiums.
 
 
 
