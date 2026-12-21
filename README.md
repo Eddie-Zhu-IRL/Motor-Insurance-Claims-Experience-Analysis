@@ -51,8 +51,7 @@ motor-insurance-pricing/
 │   └── 03_motor_pure_premium.ipynb
 │
 └── SQL/
-```
     ├── SQL scripts for data preparation
     ├── SQL views for analysis
     └── Reconciliation queries
-
+```
