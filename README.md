@@ -36,7 +36,7 @@ Acknowledgement: Credit is given to the original Kaggle dataset contributors and
 ## 4. Project Structure
 
 Project Structure
-text///
+```text
 motor-insurance-pricing/
 │
 ├── README.md
@@ -51,7 +51,7 @@ motor-insurance-pricing/
 │   └── 03_motor_pure_premium.ipynb
 │
 └── SQL/
-///
+```
     ├── SQL scripts for data preparation
     ├── SQL views for analysis
     └── Reconciliation queries
