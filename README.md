@@ -1,15 +1,13 @@
 # Motor-Insurance-Claims-Experience-Analysis
-Motor insurance claims experience analysis using Python, PostgreSQL, and Power BI, focusing on data preparation, claims aggregation, exposure analysis and rating-factor assessment.
+
 ## 1. Project Overview
 This project develops an end-to-end motor insurance pricing analysis using PostgreSQL, Python and Power BI.
 
-The dataset was sourced from Kaggle, under the IAA AI Assisted Hackathon 2026 challenge:
+The dataset was sourced from Kaggle, under the IAA AI Assisted Hackathon 2026 challenge: *Create a pricing model for a novel market as well as a pricing tool that can be used by an Actuarial team.*
 
-*Create a pricing model for a novel market as well as a pricing tool that can be used by an Actuarial team.*
+This project focuses on analyzing motor insurance claims experience, identifying relationships between policyholder and vehicle characteristics and claims risk, and estimating an indicative pure premium using frequency and severity modelling.
 
-Inspired by this challenge, the project focuses on analysing motor insurance claims experience, identifying relationships between policyholder and vehicle characteristics and claims risk, and estimating an indicative pure premium using frequency and severity modelling.
-
-The project demonstrates an actuarial workflow covering data preparation, exploratory analysis, Generalised Linear Models (GLMs), pure premium calculation and portfolio-level reporting.
+The project demonstrates an actuarial workflow covering **data preparation, exploratory analysis, Generalised Linear Models (GLMs), pure premium calculation and portfolio-level reporting.**
 
 ## 2. Dataset Source and Acknowledgement
 Source: Kaggle
