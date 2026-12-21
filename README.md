@@ -158,5 +158,102 @@ The severity estimate is calculated using the historical distribution of positiv
 
 This approach produces a common weighted average severity, which is combined with the adjusted frequency estimates to calculate policy-level pure premiums.
 
+**Aggregate results**
+
+| Metric | Result |
+| --- | --- |
+| Modelling policy-periods | 931,449 |
+| Total exposure | 748,128.70 |
+| Predicted positive claims | 97,106.72 |
+| Weighted average severity | €4,131.69 |
+| Expected claims cost | €401.22 million |
+| Aggregate pure premium | €536.29 |
+
+The aggregate pure premium is calculated by dividing total expected claims cost by total exposure.
+
+Estimated pure premium: €536.29 per policy-year.
+
+## 9. Rating Factor Analysis
+
+The project investigates claims experience across five rating factors:
+1. Driver age
+2. Years licensed
+3. No-claims bonus years
+4. Annual mileage
+5. Vehicle age
+
+Actual and predicted claims frequency and indicative pure premium are compared across the different categories.
+
+Key observations include:
+- Younger drivers and drivers with limited experience generally demonstrate higher observed claims frequency.
+- Claims frequency generally decreases as no-claims bonus years increase.
+- Higher annual mileage is associated with higher observed claims frequency.
+- Vehicle age demonstrates a less straightforward relationship with claims frequency.
+- Differences between actual and predicted frequency highlight areas where the selected model may under- or overestimate claims experience.
+
+The pure premium comparisons use the same weighted average severity across rating categories. Consequently, differences in pure premium primarily reflect differences in modelled frequency rather than independently estimated severity differences.
+
+## 10. Power BI Portfolio Dashboard
+
+A Power BI dashboard was developed to provide an overview of the motor insurance portfolio.
+
+The dashboard examines:
+- Policy counts and exposure.
+- Claims and incurred losses.
+- Net written premium.
+- Claims frequency.
+- Average claim severity.
+- Pure premium.
+- Loss ratio.
+
+Portfolio experience is analysed across the five rating factors used in the Python analysis.
+
+The dashboard provides a visual summary of portfolio characteristics and claims experience, complementing the statistical modelling work.
+
+## 11. Assumptions and Limitations
+
+The following limitations should be considered when interpreting the results:
+- Modelling population: The frequency and pure premium analysis uses a restricted population of 931,449 policy-period records, compared with 979,968 records in the portfolio overview.
+- Missing data: Records with missing mileage or vehicle age are excluded from frequency modelling.
+- Positive-claim adjustment: The positive-incurred claim proportion is based on the broader matched portfolio and is applied as a portfolio-level assumption to the modelling population.
+- Common severity assumption: A single weighted average severity based on historical peril proportions is applied across policy-level frequency predictions. Risk-specific peril mixes are not separately modelled.
+- In-sample analysis: Model fitting and assessment are conducted using the available modelling data. The results should not be interpreted as evidence of out-of-sample predictive performance.
+- Claims development: Incurred claim amounts are based on the available incurred-to-date values and may change as outstanding claims develop.
+- Indicative pricing: The calculated pure premium represents expected claims cost only. It does not include expenses, commission, reinsurance costs, profit margins, capital requirements or other commercial pricing adjustments.
+
+## 12. Conclusion
+
+This project demonstrates an end-to-end analytical approach to motor insurance pricing, combining relational data management, actuarial statistical modelling and business intelligence reporting.
+
+The analysis uses a Negative Binomial GLM for claims frequency and a Gamma GLM for claims severity, with the resulting estimates combined to calculate an indicative pure premium.
+
+Beyond the numerical results, the project highlights the importance of data quality, exposure measurement, model selection, diagnostic assessment and understanding the limitations of actuarial assumptions.
+
+The workflow provides a practical foundation for further development in insurance pricing, risk analysis and actuarial modelling.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
