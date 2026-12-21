@@ -32,3 +32,24 @@ Acknowledgement: Credit is given to the original Kaggle dataset contributors and
 |  - Matplotlib / Seaborn | Data visualization and model diagnostics |
 |  - sqlalchemy | Database connectivity and data transfer between Python and SQL databases. |
 | **Power BI** | Portfolio analysis and reporting |
+
+## 4. Project Structure
+
+motor-insurance-pricing/
+│
+├── README.md
+│
+├── Power BI/
+│   ├── Motor_Portfolio_Overview.pbix
+│   └── screenshots/
+│
+├── Python/
+│   ├── 01_motor_frequency_glm.ipynb
+│   ├── 02_motor_severity_glm.ipynb
+│   └── 03_motor_pure_premium.ipynb
+│
+└── SQL/
+    ├── SQL scripts for data preparation
+    ├── SQL views for analysis
+    └── Reconciliation queries
+
