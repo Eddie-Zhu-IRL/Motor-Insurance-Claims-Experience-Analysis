@@ -27,8 +27,8 @@ Acknowledgement: Credit is given to the original Kaggle dataset contributors and
 | --- | --- |
 | PostgreSQL | Data storage, transformation, SQL views and reconciliation |
 | Python | Data analysis and statistical modelling |
-| -Pandas / NumPy | Data manipulation and calculations |
-| -Statsmodels | GLM estimation and statistical diagnostics |
-| -Matplotlib / Seaborn | Data visualisation and model diagnostics |
-| -sqlalchemy | Database connectivity and data transfer between Python and SQL databases. |
+|  -Pandas / NumPy | Data manipulation and calculations |
+|  -Statsmodels | GLM estimation and statistical diagnostics |
+|  -Matplotlib / Seaborn | Data visualization and model diagnostics |
+|  -sqlalchemy | Database connectivity and data transfer between Python and SQL databases. |
 | Power BI | Portfolio analysis and reporting |
